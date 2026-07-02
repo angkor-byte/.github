@@ -37,18 +37,67 @@ We believe **education is the most powerful weapon you can use to change the wor
 
 ---
 
-## 🛠️ What We Build
+## 🛠️ What We Build — Web & System Development
 
-| | |
-|---|---|
-| 🅰️ **Web & System Development (for Japan)** | Business systems, internal DX, and web apps for Japanese companies — with Japanese PMs bridging the culture and Cambodian engineers building the product. |
-| 🅱️ **[Encore Angkor](https://encore-angkor.angkor-byte.com)** | A platform connecting Japanese freelance engineers with Cambodian engineers — because *in the AI era, management experience is the skill that keeps rising in value.* |
+We design and build **real software for Japanese companies**: business systems, internal DX tools, and web applications. Japanese PMs bridge the language and culture; our Cambodian engineers architect and ship the product.
+
+- 🏭 **Business & operations systems** — order management, inventory, invoicing, customer management
+- 🧩 **Internal DX** — turning messy Excel workflows into clean, modern web systems
+- 🔧 **System modernization** — refactoring and rebuilding legacy systems
+- 🤖 **AI-powered features** — meeting-minutes automation, document OCR, chatbots
+
+**80% of our clients are building a system for the very first time.** So we don't just write code — we walk beside our clients, start with an MVP, and grow it safely in phases. That's why *communication* and *ownership* matter here as much as *coding*.
 
 ---
 
-## ⚙️ Our AI-Native Stack
+## 🤖 We Build With AI — By Default
 
-We are **AI-native from day one.** Every engineer uses Claude Code & Cursor daily — not to replace skill, but to amplify it. Small team, sharp tools, high quality.
+At Angkor Byte, **AI is not optional. It's how we work, from day one.**
+
+Every engineer uses **Claude Code** and **Cursor** every single day. This isn't about replacing engineers — it's about **amplifying** them. A small, sharp team that produces the quality and speed of a much larger one.
+
+In the AI era, writing code line-by-line is becoming a commodity. So the skills we invest in are the ones AI *can't* replace:
+
+- 🧠 **Judgment** — deciding *what* to build and *why*
+- 🗣️ **Communication** — understanding the real problem behind the request
+- 🎛️ **Orchestration** — directing AI tools to produce great results, fast
+
+> If you love learning the newest tools and using them to do things that used to take a whole team — you'll feel at home here.
+
+---
+
+## 🚀 More Than a Coder — Your Growth Path
+
+Here's what makes Angkor Byte different for your career:
+
+**We don't box you into "just writing code."**
+
+Because AI handles more of the pure coding, our engineers grow *outward* — into the work that creates the most value:
+
+```
+   Write code (AI-amplified)
+            │
+            ▼
+   Understand the client's real needs   ← requirements & communication
+            │
+            ▼
+   Talk directly with clients            ← sales-facing / proposals
+            │
+            ▼
+   Lead projects & guide the team        ← project management
+```
+
+- 💬 **Client-facing & sales.** You'll learn to hear the *business reason* behind a request — not just build to spec. Great engineers who can also talk to customers are rare and valuable.
+- 📋 **Project management.** Own timelines, guide teammates, and deliver outcomes. **In the AI age, management experience is the skill that keeps rising in value.**
+- 🌏 **A career with no ceiling.** Start as an engineer, and grow into a leader who builds *and* runs the business.
+
+This is why our mission talks about *opportunity*: we're not hiring hands to type — we're growing the engineers, communicators, and leaders of Cambodia's future.
+
+---
+
+## ⚙️ Our Stack
+
+The tools you'll use and master with us:
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
